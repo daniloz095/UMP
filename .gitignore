@@ -1,0 +1,9 @@
+out/
+dist/
+*.apk
+*.idsig
+*.dex
+*.arsc
+*.so
+*.ttf
+*.db
